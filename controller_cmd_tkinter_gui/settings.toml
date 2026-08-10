@@ -1,0 +1,18 @@
+[defaults]
+delay = 15
+duration = 20
+enable = true
+
+[limits.delay]
+min = 0
+max = 500
+
+[limits.duration]
+min = 0
+max = 500
+
+
+[alarms]
+"Pump Speed Error" = 1
+"Controller Error" = 2
+"High Power Error" = 3

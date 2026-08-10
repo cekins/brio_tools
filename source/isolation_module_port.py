@@ -3,13 +3,14 @@ Module for finding the port of the isolation module automatically without needin
 """
 from serial.tools import list_ports
 
-PID = 60000
+# Vendor ID - the ID of the manufacturer (Silicon Labs)
 VID = 4292
 
-# Unused
-SERIAL_NUMBER = '14C2A03EE97BED11A4C4BADE2F219A6D'
+# Product ID - the ID of the model of device manufactured
+PID = 60000
 
-test_ports = list_ports.comports()
+# Serial Number - Sometimes its necessary to whitelist specific devices with serial number. Shouldn't be needed here
+SERIAL_NUMBER = '14C2A03EE97BED11A4C4BADE2F219A6D'
 
 
 def get_port() -> str:
