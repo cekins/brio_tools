@@ -1,0 +1,97 @@
+api_id = 327851
+version = 6
+has_children = false
+indent = 7
+heading = "4.7.9.6.2.5"
+name = "Unlock Duration"
+
+[[steps]]
+action = '''
+<p>Click on the lock icon in&nbsp;the bottom Navigation Bar</p>
+'''
+expected_result = '''
+<p>The Unlock Duration options are:</p>
+
+<ul>
+	<li>5 minutes</li>
+	<li>15 minutes</li>
+	<li>30 minutes</li>
+	<li>2 hours</li>
+</ul>
+'''
+notes = '''
+<p>Icon images can be located in:</p>
+
+<p><a href=""https://briohealthsolutions.jamacloud.com/perspective.req#/items/58645?projectId=51"">Navigation Bar - Jama Software</a></p>
+'''
+
+[[steps]]
+fields = ['unlock_duration', 'iteration']
+values = [
+    ['5 minutes', '1'],
+    ['15 minutes', '2'],
+    ['30 minutes', '3'],
+    ['2 hours', '4'],
+]
+[[steps.duplicates]]
+action = '''
+<p>Input a correct password and select the unlock duration of <strong>unlock_duration</strong>. Start timing using a stopwatch.</p>
+'''
+expected_result = '''
+<p>The unlock icon and&nbsp;corresponding countdown of the unlock duration are displayed in the bottom Navigation Bar.</p>
+'''
+notes = '''
+<p>Icon images can be located in:</p>
+
+<p><a href=""https://briohealthsolutions.jamacloud.com/perspective.req#/items/58645?projectId=51"">Navigation Bar - Jama Software</a></p>
+'''
+
+[[steps.duplicates]]
+action = '''
+<p>While the Monitor is unlocked, try to modify the following settings:</p>
+
+<ul>
+	<li>Pump settings</li>
+	<li>Patient settings</li>
+	<li>Controller settings</li>
+</ul>
+'''
+expected_result = '''
+<p>The settings can be modified without requiring a password while the Monitor is unlocked.</p>
+'''
+notes = '''
+<p>N/A</p>
+'''
+[[steps.duplicates]]
+action = '''
+<p>When the unlock countdown reaches 0, stop timing. Record the time as <strong>T_iteration</strong></p>
+'''
+expected_result = '''
+<p>Verify the following:</p>
+
+<ul>
+	<li><strong>T_iteration</strong> is&nbsp;<strong>unlock_duration</strong>&nbsp;± 5 seconds.</li>
+	<li>The unlock icon becomes a lock icon.</li>
+</ul>
+'''
+notes = '''
+<p>Icon images can be located in:</p>
+
+<p><a href=""https://briohealthsolutions.jamacloud.com/perspective.req#/items/58645?projectId=51"">Navigation Bar - Jama Software</a></p>
+'''
+[[steps.duplicates]]
+action = '''
+<p>While the Monitor is locked, try to modify the following settings without inputting a password:</p>
+
+<ul>
+	<li>Pump settings</li>
+	<li>Patient settings</li>
+	<li>Controller settings</li>
+</ul>
+'''
+expected_result = '''
+<p>The settings cannot be modified without inputting a password.</p>
+'''
+notes = '''
+<p>N/A</p>
+'''

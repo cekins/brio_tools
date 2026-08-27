@@ -1,0 +1,38 @@
+[metadata]
+api_id = 327508
+version = 3
+has_children = false
+indent = 5
+heading = "4.7.9.6.3.2"
+name = "Duplicate of Controller Failure"
+
+[[steps]]
+fields = ['source1', 'source2']
+values = [
+    ['Controller AC Adapter', 'Nothing'],
+    ['Controller AC Adapter', 'External Battery'],
+    ['Controller AC Adapter', 'Controller AC Adapter'],
+    ['Nothing', 'Controller AC Adapter'],
+    ['External Battery', 'Controller AC Adapter'],
+    ['Nothing', 'Nothing']
+]
+[[steps.duplicates]]
+action = '''<p>Perform the following steps:</p>
+
+<ul>
+	<li>Connect&nbsp;&lt;source1&gt; to the Primary Power Port</li>
+	<li>Connect&nbsp;&lt;source2&gt;&nbsp;to the Emergency Power Port</li>
+</ul>
+
+<p>&nbsp;</p>'''
+
+expected_result = '''<p>Verify the following:</p>
+
+<ul>
+	<li>The Primary Power Status Icon shows that the Primary Power Port is connected to&nbsp;&lt;source1&gt;</li>
+	<li>The Emergency Power Status Icon shows that the Emergency Power Port is connected to&nbsp;&lt;source2&gt;</li>
+</ul>'''
+notes = '''<p>Icon images can be located in:</p>
+
+<p><a href="https://briohealthsolutions.jamacloud.com/perspective.req#/items/58649?projectId=51">Status Bar - Jama Software</a></p>
+'''

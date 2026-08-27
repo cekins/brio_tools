@@ -1,0 +1,43 @@
+api_id = 326907
+version = 8
+has_children = false
+indent = 7
+heading = "4.7.9.6.1.1.1.3"
+name = "Connected One Battery"
+
+[[steps]]
+fields = ['primary_source', 'emergency_source']
+values = [
+    ['External Battery (75%, 100%]', 'Nothing'],
+    ['External Battery (50%, 75%]', 'Nothing'],
+    ['External Battery (25%, 50%]', 'Nothing'],
+    ['External Battery (0%, 25%]', 'Nothing'],
+    ['External Battery (depleted)', 'Nothing'],
+    ['Nothing', 'External Battery (75%, 100%]'],
+    ['Nothing', 'External Battery (50%, 75%]'],
+    ['Nothing', 'External Battery (25%, 50%]'],
+    ['Nothing', 'External Battery (0%, 25%]'],
+    ['Nothing', 'External Battery (depleted)'],
+]
+[[steps.duplicates]]
+action = '''
+<p>Perform the following steps:</p>
+
+<ul>
+	<li>Connect&nbsp;<strong>primary_source</strong>&nbsp;to the Primary Power Port through the Isolation Module</li>
+	<li>Connect&nbsp;<strong>emergency_source&nbsp;</strong>to the Emergency Power Port</li>
+</ul>
+'''
+expected_result = '''
+<p>Verify the following:</p>
+
+<ul>
+	<li>The Primary Power Status Icon shows that the Primary Power Port is connected to&nbsp;<strong>primary_source</strong></li>
+	<li>The Emergency Power Status Icon shows that the Emergency Power Port is connected to&nbsp;<strong>emergency_source</strong></li>
+</ul>
+'''
+notes = '''
+<p><span style="font-size:11.0pt"><span style="font-family:Calibri">Icon images can be located in:</span></span></p>
+
+<p><span style="font-size:11.0pt"><span style="font-family:Calibri"><a href="https://briohealthsolutions.jamacloud.com/perspective.req#/items/58649?projectId=51">Status Bar - Jama Software</a></span></span></p>
+'''

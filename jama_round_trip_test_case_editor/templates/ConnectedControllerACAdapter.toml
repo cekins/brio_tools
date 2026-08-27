@@ -1,0 +1,41 @@
+api_id = 326195
+version = 18
+has_children = false
+indent = 7
+heading = "4.7.9.6.1.1.1.1"
+name = "Connected Controller AC Adapter"
+
+[[steps]]
+fields = ['source1', 'source2']
+values = [
+    ['Controller AC Adapter', 'Nothing'],
+    ['Controller AC Adapter', 'External Battery'],
+    ['Controller AC Adapter', 'Controller AC Adapter'],
+    ['Nothing', 'Controller AC Adapter'],
+    ['External Battery', 'Controller AC Adapter'],
+    ['Nothing', 'Nothing']
+]
+[[steps.duplicates]]
+action = '''
+<p>Perform the following steps:</p>
+
+<ul>
+	<li>Connect <strong>source1 </strong>to the Primary Power Port through the Isolation Module</li>
+	<li>Connect&nbsp;<strong>source2&nbsp;</strong>to the Emergency Power Port</li>
+</ul>
+
+<p>&nbsp;</p>
+'''
+expected_result = '''
+<p>Verify the following:</p>
+
+<ul>
+	<li>The Primary Power Status Icon shows that the Primary Power Port is connected to&nbsp;<strong>source1</strong></li>
+	<li>The Emergency Power Status Icon shows that the Emergency Power Port is connected to&nbsp;<strong>source2</strong></li>
+</ul>
+'''
+notes = '''
+<p>Icon images can be located in:</p>
+
+<p><a href="https://briohealthsolutions.jamacloud.com/perspective.req#/items/58649?projectId=51">Status Bar - Jama Software</a></p>
+'''
